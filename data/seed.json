@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "subject": "Physics",
+    "grade": "Class 9-12",
+    "title": "Motion, Forces & Energy",
+    "source_name": "NCERT Physics Core",
+    "full_text": "Section 1: Motion Along a Straight Line\nDistance is the total path length (scalar quantity). Displacement is the shortest distance from initial to final position (vector quantity). Speed = distance/time. Velocity = displacement/time. Acceleration = (v - u)/t.\nEquations of motion: v = u + at, s = ut + (1/2)at^2, v^2 - u^2 = 2as.\nUniform Circular Motion is accelerated because direction changes continuously at speed v = 2*pi*r / t.\n\nSection 2: Newton's Laws of Motion & Momentum\n1st Law (Inertia): An object remains at rest or uniform motion unless acted upon by external unbalanced force. Mass is the measure of inertia.\n2nd Law: F = m * a. Momentum p = m * v. Rate of change of momentum is proportional to applied force.\n3rd Law: Action and reaction are equal and opposite, acting simultaneously on two different bodies.\nLaw of Conservation of Momentum: Total momentum before collision = total momentum after collision (m1*u1 + m2*u2 = m1*v1 + m2*v2)."
+  },
+  {
+    "id": 2,
+    "subject": "Chemistry",
+    "grade": "Class 9-12",
+    "title": "Atoms, Molecules & Chemical Reactions",
+    "source_name": "NCERT Chemistry Core",
+    "full_text": "Section 1: Matter & Atomic Structure\nMatter is made up of tiny particles (atoms and molecules). Atoms consist of subatomic particles: Protons (+ charge, nucleus), Neutrons (neutral, nucleus), and Electrons (- charge, orbits).\nAtomic number (Z) = number of protons. Mass number (A) = protons + neutrons. Isotopes are atoms of same element with same Z but different A.\n\nSection 2: Chemical Bonding & Reactions\nTypes of Chemical Reactions:\n1) Combination Reaction: A + B -> AB\n2) Decomposition Reaction: AB -> A + B\n3) Displacement Reaction: A + BC -> AC + B\n4) Double Displacement: AB + CD -> AD + CB\n5) Oxidation & Reduction (Redox): Gain of oxygen / loss of hydrogen is oxidation; loss of oxygen / gain of hydrogen is reduction.\nPeriodic Table: Elements are arranged by increasing atomic number Z. Groups (columns) have same valence electrons; Periods (rows) indicate electron shells."
+  },
+  {
+    "id": 3,
+    "subject": "Biology",
+    "grade": "Class 9-12",
+    "title": "Cell Biology, Life Processes & Ecosystems",
+    "source_name": "NCERT Biology Core",
+    "full_text": "Section 1: Cell - The Fundamental Unit of Life\nThe cell is the basic structural and functional unit of life. Prokaryotic cells lack membrane-bound nucleus (e.g. bacteria); Eukaryotic cells have true nucleus and organelles (mitochondria, chloroplasts, endoplasmic reticulum, Golgi apparatus).\nPhotosynthesis: Plants convert CO2 + H2O + sunlight -> Glucose (C6H12O6) + O2 using chlorophyll pigment inside chloroplasts.\nEquation: 6CO2 + 6H2O + light -> C6H12O6 + 6O2.\n\nSection 2: Human Physiology & Heredity\nRespiration: Glucose + O2 -> CO2 + H2O + ATP energy (Mitochondria = powerhouse of cell).\nCirculation: Heart pumps oxygenated blood via arteries and deoxygenated blood via veins.\nDNA & Heredity: DNA (Deoxyribonucleic acid) carries genetic information in chromosomes inside nucleus. Mendel's laws govern dominant and recessive trait inheritance."
+  },
+  {
+    "id": 4,
+    "subject": "Mathematics",
+    "grade": "Class 9-12",
+    "title": "Algebra, Geometry & Trigonometry",
+    "source_name": "NCERT Mathematics Core",
+    "full_text": "Section 1: Polynomials & Quadratic Equations\nQuadratic equation standard form: ax^2 + bx + c = 0.\nQuadratic formula: x = (-b ± sqrt(b^2 - 4ac)) / (2a).\nDiscriminant D = b^2 - 4ac. If D > 0: two real distinct roots; D = 0: two equal real roots; D < 0: complex roots.\nPythagoras Theorem: In a right-angled triangle, Hypotenuse^2 = Base^2 + Perpendicular^2 (h^2 = b^2 + p^2).\n\nSection 2: Trigonometry & Calculus Essentials\nTrigonometric Ratios: sin(θ) = Opposite/Hypotenuse, cos(θ) = Adjacent/Hypotenuse, tan(θ) = Opposite/Adjacent.\nIdentity: sin^2(θ) + cos^2(θ) = 1, 1 + tan^2(θ) = sec^2(θ)."
+  },
+  {
+    "id": 5,
+    "subject": "Social Studies & History",
+    "grade": "Class 9-10",
+    "title": "World History, Geography & Civics",
+    "source_name": "NCERT Social Science",
+    "full_text": "Section 1: French Revolution & Modern History\nThe French Revolution (1789) ended feudalism and monarchy under Louis XVI. Key principles: Liberty, Equality, Fraternity. Led to the Declaration of the Rights of Man.\nSection 2: Geography & Democratic Politics\nLatitude and Longitude locate places on Earth. Democracy is a form of government where rulers are elected by the people. Indian Constitution drafted by Dr. B.R. Ambedkar ensures Fundamental Rights (Equality, Freedom, Secularism)."
+  },
+  {
+    "id": 6,
+    "subject": "Computer Science & AI",
+    "grade": "All Grades",
+    "title": "Python Programming, Data & AI Basics",
+    "source_name": "Computer Science Reference",
+    "full_text": "Section 1: Python Basics & Algorithms\nPython is a high-level interpreted programming language. Data types: int, float, str, list, dict, bool. Variables store values. Conditionals: if, elif, else. Loops: for, while. Functions defined with def keyword.\nSection 2: Data Structures & AI Logic\nArrays/Lists store sequential data. Machine Learning uses algorithms to learn patterns from data (Supervised, Unsupervised, Reinforcement Learning)."
+  }
+]

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUMITSIR — AI Universal Doubt-Solving & Adaptive Learning Platform</title>
+  <meta name="description" content="SUMITSIR AI — Universal Doubt-Solving Platform powered by Live AI.">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="container">
+    <nav class="navbar">
+      <a href="#" class="brand-logo">
+        <span class="brand-mark"></span>
+        <span>SUMITSIR</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#doubts" class="nav-link active">Ask Any Doubt</a></li>
+        <li><a href="#practice" class="nav-link">Adaptive Practice</a></li>
+        <li><a href="#dashboard" class="nav-link">Progress Dashboard</a></li>
+      </ul>
+      <button class="btn-aurora" onclick="document.getElementById('question-input').focus()">
+        Ask Sumit Sir AI ↗
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="container hero-section">
+    <div class="hero-content">
+      <span class="section-label">Universal Live AI Terminal</span>
+      <h1 class="display-title">Ask SUMITSIR AI Anything. Master Every Subject.</h1>
+      <p class="hero-subtitle">
+        Get instant, step-by-step doubt resolution across <strong>Physics, Chemistry, Biology, Mathematics, History, Civics, Computer Science, & General Knowledge</strong> with tailored complexity levels, concept practice, and adaptive misconception correction.
+      </p>
+      <div style="display: flex; gap: 16px; align-items: center;">
+        <a href="#doubts" class="btn-aurora">Ask Doubt Now ↗</a>
+        <a href="#dashboard" class="btn-kelp">View Student Analytics</a>
+      </div>
+    </div>
+    <div class="canvas-container">
+      <canvas id="particle-canvas"></canvas>
+    </div>
+  </section>
+
+  <!-- Main Doubt Solving & Learning Section -->
+  <main class="container">
+    
+    <!-- Ask Doubt Form Card -->
+    <section id="doubts" class="card-kelp">
+      <span class="section-label">SUMITSIR Interactive AI Tutor</span>
+      <h2 class="subheading" style="margin-bottom: 20px;">Ask Your Doubt on Any Subject</h2>
+      
+      <form id="doubt-form" class="doubt-form">
+        <div class="form-group">
+          <label class="form-label" for="chapter-select">Select Subject / Chapter (Or Universal Mode)</label>
+          <select id="chapter-select" class="select-input">
+            <option value="0">🌟 Universal Mode — All Subjects & General Knowledge</option>
+            <option value="1">Physics — Motion, Forces & Energy</option>
+            <option value="2">Chemistry — Atoms, Molecules & Chemical Reactions</option>
+            <option value="3">Biology — Cell Biology, Photosynthesis & Life Processes</option>
+            <option value="4">Mathematics — Algebra, Geometry & Trigonometry</option>
+            <option value="5">Social Studies — World History, Geography & Civics</option>
+            <option value="6">Computer Science — Python Programming & AI Basics</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="question-input">Enter Your Question or Doubt</label>
+          <textarea id="question-input" class="text-input" placeholder="e.g. How does photosynthesis work? OR How to solve quadratic equations using discriminant? OR Explain Newton's 3rd law with real examples!"></textarea>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+          <div class="form-group">
+            <label class="form-label">Explanation Complexity Level</label>
+            <div class="complexity-toggle">
+              <button type="button" class="toggle-btn" data-level="Simple">Simple</button>
+              <button type="button" class="toggle-btn active" data-level="Standard">Standard</button>
+              <button type="button" class="toggle-btn" data-level="Detailed">Detailed</button>
+            </div>
+          </div>
+
+          <button type="submit" id="submit-doubt-btn" class="btn-aurora">
+            <span>Ask Sumit Sir AI</span> <span style="font-size: 16px;">↗</span>
+          </button>
+        </div>
+      </form>
+
+      <!-- AI Answer Card (Hidden by default until asked) -->
+      <div id="result-card" class="card-recessed" style="display: none; margin-top: 32px; padding: 36px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+          <span class="section-label" style="color: #cbfffc;">Grounded Explanation</span>
+          <span id="ai-model-badge" class="section-label" style="font-size: 10px; color: #2ecc71;">SUMITSIR LIVE AI</span>
+        </div>
+
+        <div id="result-answer" style="color: #ffffff; font-size: 16px; line-height: 1.6;"></div>
+
+        <!-- Citation Box -->
+        <div id="citation-container" class="citation-box" style="display: none;">
+          <div class="citation-title">
+            <span>📖 Key Principle / Citation</span> — <span id="citation-source">SUMITSIR AI Knowledge Base</span>
+          </div>
+          <div id="citation-text" style="font-style: italic; color: #bbc7c6;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Practice Questions Section -->
+    <section id="practice" class="card-kelp" style="margin-top: 40px;">
+      <span class="section-label">Adaptive Assessment</span>
+      <h2 class="subheading" style="margin-bottom: 8px;">Targeted Concept Practice</h2>
+      <p style="color: #bbc7c6; font-size: 14px;">Answer concept MCQs generated directly from your doubt to test your understanding.</p>
+
+      <div id="practice-questions-list">
+        <p style="color: #707777; margin-top: 20px; font-style: italic;">Ask a doubt above to automatically unlock concept practice questions!</p>
+      </div>
+    </section>
+
+    <!-- Misconception Engine Container -->
+    <div id="misconception-engine-container" style="display: none;"></div>
+
+    <!-- Student Progress Dashboard -->
+    <section id="dashboard" class="card-recessed" style="margin-top: 40px;">
+      <div style="display: grid; grid-template-columns: 1fr 340px; gap: 40px; align-items: start;">
+        <div>
+          <span class="section-label">Real-Time Analytics</span>
+          <h2 class="display-title" style="font-size: 40px;">Student Progress Dashboard</h2>
+          <p style="color: #bbc7c6; font-size: 15px; margin-bottom: 24px;">
+            Tracking your mastery breakdown across subjects, laws, equations, and core principles.
+          </p>
+
+          <div id="dashboard-scores-grid" class="dashboard-grid">
+            <!-- Rendered by app.js -->
+          </div>
+        </div>
+
+        <div>
+          <span class="section-label">Knowledge Mapping</span>
+          <div style="background-color: var(--color-liquid-kelp); border-radius: var(--radius-cards); padding: 24px; margin-top: 10px;">
+            <h4 style="font-size: 16px; margin-bottom: 12px; color: #ffffff;">Strong Topics</h4>
+            <p id="strong-topics-list" style="color: #2ecc71; font-weight: 500; font-size: 14px; margin-bottom: 20px;">Loading...</p>
+
+            <h4 style="font-size: 16px; margin-bottom: 12px; color: #ffffff;">Needs Focus (Weak)</h4>
+            <p id="weak-topics-list" style="color: #e74c3c; font-weight: 500; font-size: 14px; margin-bottom: 20px;">Loading...</p>
+
+            <canvas id="molecule-canvas" style="width: 100%; height: 220px; border-radius: 8px; margin-top: 10px;"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Recessed Well Footer -->
+  <footer>
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+      <div>
+        <div class="brand-logo" style="margin-bottom: 8px;">
+          <span class="brand-mark"></span>
+          <span>SUMITSIR</span>
+        </div>
+        <p style="color: #707777; font-size: 13px;">Universal AI Doubt-Solving & Adaptive Learning Platform</p>
+      </div>
+      <div style="font-size: 12px; color: #707777;">
+        <span>Powered by SUMITSIR AI • Universal Multi-Subject Knowledge Engine</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/particle-sphere.js"></script>
+  <script src="/js/molecule-graphic.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
